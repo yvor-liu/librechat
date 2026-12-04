@@ -1,0 +1,134 @@
+version: 1.3.19
+cache: true
+
+endpoints:
+  custom:
+    # ================= 5 个 OpenAI 兼容格式中转站 =================
+    # 提示：修改 modelDisplayLabel 即可自定义前端显示名称，不要修改 name 以免丢失已保存的密钥
+    - name: "OpenAIRelay1"
+      apiKey: "user_provided"
+      baseURL: "user_provided"
+      models:
+        default:
+          - "gpt-4o"
+          - "gpt-4o-mini"
+          - "o3-mini"
+        fetch: true
+      titleConvo: true
+      titleModel: "current_model"
+      modelDisplayLabel: "OpenAI中转1"
+
+    - name: "OpenAIRelay2"
+      apiKey: "user_provided"
+      baseURL: "user_provided"
+      models:
+        default:
+          - "gpt-4o"
+          - "gpt-4o-mini"
+        fetch: true
+      titleConvo: true
+      titleModel: "current_model"
+      modelDisplayLabel: "OpenAI中转2"
+
+    - name: "OpenAIRelay3"
+      apiKey: "user_provided"
+      baseURL: "user_provided"
+      models:
+        default:
+          - "gpt-4o"
+          - "deepseek-chat"
+        fetch: true
+      titleConvo: true
+      titleModel: "current_model"
+      modelDisplayLabel: "OpenAI中转3"
+
+    - name: "OpenAIRelay4"
+      apiKey: "user_provided"
+      baseURL: "user_provided"
+      models:
+        default:
+          - "gpt-4o"
+          - "gemini-2.5-pro"
+        fetch: true
+      titleConvo: true
+      titleModel: "current_model"
+      modelDisplayLabel: "OpenAI中转4"
+
+    - name: "OpenAIRelay5"
+      apiKey: "user_provided"
+      baseURL: "user_provided"
+      models:
+        default:
+          - "gpt-4o"
+          - "gpt-4o-mini"
+        fetch: true
+      titleConvo: true
+      titleModel: "current_model"
+      modelDisplayLabel: "OpenAI中转5"
+
+    # ================= 5 个 Anthropic 原生格式中转站 =================
+    - name: "AnthropicRelay1"
+      type: "anthropic"
+      apiKey: "user_provided"
+      baseURL: "user_provided"
+      models:
+        default:
+          - "claude-3-7-sonnet-latest"
+          - "claude-3-5-sonnet-latest"
+          - "claude-3-5-haiku-latest"
+        fetch: true
+      titleConvo: true
+      titleModel: "current_model"
+      modelDisplayLabel: "Claude中转1"
+
+    - name: "AnthropicRelay2"
+      type: "anthropic"
+      apiKey: "user_provided"
+      baseURL: "user_provided"
+      models:
+        default:
+          - "claude-3-7-sonnet-latest"
+          - "claude-3-5-sonnet-latest"
+        fetch: true
+      titleConvo: true
+      titleModel: "current_model"
+      modelDisplayLabel: "Claude中转2"
+
+    - name: "AnthropicRelay3"
+      type: "anthropic"
+      apiKey: "user_provided"
+      baseURL: "user_provided"
+      models:
+        default:
+          - "claude-3-7-sonnet-latest"
+          - "claude-3-5-sonnet-latest"
+        fetch: true
+      titleConvo: true
+      titleModel: "current_model"
+      modelDisplayLabel: "Claude中转3"
+
+    - name: "AnthropicRelay4"
+      type: "anthropic"
+      apiKey: "user_provided"
+      baseURL: "user_provided"
+      models:
+        default:
+          - "claude-3-7-sonnet-latest"
+          - "claude-3-5-sonnet-latest"
+        fetch: true
+      titleConvo: true
+      titleModel: "current_model"
+      modelDisplayLabel: "Claude中转4"
+
+    - name: "AnthropicRelay5"
+      type: "anthropic"
+      apiKey: "user_provided"
+      baseURL: "user_provided"
+      models:
+        default:
+          - "claude-3-7-sonnet-latest"
+          - "claude-3-5-sonnet-latest"
+        fetch: true
+      titleConvo: true
+      titleModel: "current_model"
+      modelDisplayLabel: "Claude中转5"
