@@ -1,12 +1,20 @@
-name: Auto Update LibreChat on Render
+name: Trigger SnapDeploy Official Image Sync
 on:
   schedule:
-    - cron: "0 5 * * *" # 每天 UTC 05:00 自动触发更新
-  workflow_dispatch:     # 支持随时手动点击立即更新
+    - cron: "0 5 * * *" # 每天 UTC 05:00 自动触发一次同步
+  workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
-  trigger-render-deploy:
+  trigger-deploy:
     runs-on: ubuntu-latest
     steps:
-      - name: Trigger Render Deploy Hook
-        run: curl -fsS -X POST "${{ secrets.RENDER_DEPLOY_HOOK }}"
+      - uses: actions/checkout@v4
+      - name: Empty commit to trigger SnapDeploy rebuild
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit --allow-empty -m "chore: sync upstream librechat image"
+          git push
