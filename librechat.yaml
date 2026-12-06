@@ -8,6 +8,7 @@ endpoints:
     - name: "OpenAI1"
       apiKey: "user_provided"
       baseURL: "user_provided"
+      iconURL: "openAI"
       models:
         default:
           - "gpt-6.2-astra"
@@ -19,6 +20,7 @@ endpoints:
     - name: "OpenAI2"
       apiKey: "user_provided"
       baseURL: "user_provided"
+      iconURL: "openAI"
       models:
         default:
           - "gpt-6.2-astra"
@@ -30,6 +32,7 @@ endpoints:
     - name: "OpenAI3"
       apiKey: "user_provided"
       baseURL: "user_provided"
+      iconURL: "openAI"
       models:
         default:
           - "gpt-6.2-astra"
@@ -41,6 +44,7 @@ endpoints:
     - name: "OpenAI4"
       apiKey: "user_provided"
       baseURL: "user_provided"
+      iconURL: "openAI"
       models:
         default:
           - "gpt-6.2-astra"
@@ -52,6 +56,7 @@ endpoints:
     - name: "OpenAI5"
       apiKey: "user_provided"
       baseURL: "user_provided"
+      iconURL: "openAI"
       models:
         default:
           - "gpt-6.2-astra"
@@ -64,6 +69,7 @@ endpoints:
       provider: "anthropic"
       apiKey: "user_provided"
       baseURL: "user_provided"
+      iconURL: "anthropic"
       headers: 
         anthropic-version: "2023-06-01"
       models:
@@ -77,6 +83,7 @@ endpoints:
       provider: "anthropic"
       apiKey: "user_provided"
       baseURL: "user_provided"
+      iconURL: "anthropic"
       headers: 
         anthropic-version: "2023-06-01"
       models:
@@ -90,6 +97,7 @@ endpoints:
       provider: "anthropic"
       apiKey: "user_provided"
       baseURL: "user_provided"
+      iconURL: "anthropic"
       headers: 
         anthropic-version: "2023-06-01"
       models:
@@ -103,6 +111,7 @@ endpoints:
       provider: "anthropic"
       apiKey: "user_provided"
       baseURL: "user_provided"
+      iconURL: "anthropic"
       headers: 
         anthropic-version: "2023-06-01"
       models:
@@ -116,6 +125,7 @@ endpoints:
       provider: "anthropic"
       apiKey: "user_provided"
       baseURL: "user_provided"
+      iconURL: "anthropic"
       headers: 
         anthropic-version: "2023-06-01"
       models:
